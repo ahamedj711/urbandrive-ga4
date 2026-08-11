@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UrbanDrive Motors | Premium Cars</title>
+  <!-- GA4 PRACTICE: Paste your Google tag here after creating a GA4 property -->
+  <!-- Example: G-XXXXXXXXXX -->
+  <style>
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;color:#222;background:#f7f7f7}
+    nav{background:#111;color:#fff;padding:18px 8%;display:flex;justify-content:space-between}
+    nav a{color:#fff;text-decoration:none;margin-left:22px}.hero{padding:80px 8%;background:#ddd}
+    .hero h1{font-size:46px;margin:0 0 15px}.hero p{font-size:19px;max-width:600px}
+    .btn{display:inline-block;padding:14px 24px;background:#111;color:#fff;text-decoration:none;border-radius:6px;margin-top:12px}
+    section{padding:55px 8%}.cards{display:flex;gap:22px;flex-wrap:wrap}.card{background:#fff;padding:25px;border-radius:10px;flex:1;min-width:220px;box-shadow:0 2px 10px #ddd}
+    form{max-width:600px;background:#fff;padding:28px;border-radius:10px}.field{margin-bottom:16px}
+    label{display:block;margin-bottom:6px;font-weight:bold}input,select{width:100%;padding:12px;border:1px solid #ccc;border-radius:5px}
+    footer{background:#111;color:#fff;text-align:center;padding:25px}
+  </style>
+</head>
+<body>
+<nav>
+  <strong>UrbanDrive Motors</strong>
+  <div><a href="index.html">Home</a><a href="#cars">Cars</a><a href="#lead-form">Test Drive</a></div>
+</nav>
+
+<div class="hero">
+  <h1>Drive Something Extraordinary</h1>
+  <p>Explore premium SUVs and sedans designed for comfort, performance and everyday adventure.</p>
+  <a class="btn" href="#cars" id="view_cars">Explore Cars</a>
+  <a class="btn" href="#lead-form" id="hero_test_drive">Book a Test Drive</a>
+</div>
+
+<section id="cars">
+  <h2>Featured Cars</h2>
+  <div class="cards">
+    <div class="card"><h3>Urban X7 SUV</h3><p>7-seater premium SUV.</p><p><strong>From ₹24.99 Lakh</strong></p><a class="btn" href="car-details.html?car=urban-x7" id="x7_details">View Details</a></div>
+    <div class="card"><h3>Urban S5 Sedan</h3><p>Sporty executive sedan.</p><p><strong>From ₹18.49 Lakh</strong></p><a class="btn" href="car-details.html?car=urban-s5" id="s5_details">View Details</a></div>
+    <div class="card"><h3>Urban E9</h3><p>Premium electric crossover.</p><p><strong>From ₹29.99 Lakh</strong></p><a class="btn" href="car-details.html?car=urban-e9" id="e9_details">View Details</a></div>
+  </div>
+</section>
+
+<section id="lead-form">
+  <h2>Book a Test Drive</h2>
+  <p>Submit the form to simulate a lead-generation conversion.</p>
+  <form action="thank-you.html" method="get" id="test_drive_form">
+    <div class="field"><label for="name">Name</label><input id="name" name="name" required></div>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+    <div class="field"><label for="city">City</label><select id="city" name="city"><option>Chennai</option><option>Bengaluru</option><option>Hyderabad</option><option>Mumbai</option></select></div>
+    <div class="field"><label for="car">Preferred Car</label><select id="car" name="car"><option>Urban X7</option><option>Urban S5</option><option>Urban E9</option></select></div>
+    <button class="btn" type="submit" id="submit_lead">Submit Test Drive Request</button>
+  </form>
+</section>
+
+<footer>© 2026 UrbanDrive Motors — GA4 Practice Website</footer>
+</body>
+</html>
